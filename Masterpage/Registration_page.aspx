@@ -20,58 +20,106 @@
                         <div class="row justify-content-center">
                             <div class="col-lg-7">
                                 <div class="card shadow-lg border-0 rounded-lg mt-5">
-                                    <div class="card-header"><h3 class="text-center font-weight-light my-4">Create Account</h3></div>
+                                    <div class="card-header"><h3 class="text-center font-weight-light my-4">Create Account</h3
+                                        <a href="Registration_page.aspx"></a></div>
                                     <div class="card-body">
+                                        
+
                                         <form runat="server">
-                                            <div class="row mb-3">
-                                                <div class="col-md-6">
-                                                    <div class="form-floating mb-3 mb-md-0">
-                                                        <asp:TextBox ID="TextBox1" runat="server" class="form-control" placeholder="Enter your first name"></asp:TextBox>
-                                                      
-                                                        <label for="inputFirstName">First name</label>
-                                                    </div>
-                                                </div>
-                                                <div class="col-md-6">
-                                                    <div class="form-floating">
-                                                        <asp:TextBox ID="TextBox2" runat="server" class="form-control" placeholder="Enter your last name"></asp:TextBox>
-                                                      
-                                                        <label for="inputLastName">Last name</label>
-                                                    </div>
-                                                </div>
-                                            </div>
-                                            <div class="form-floating mb-3">
-                                                <asp:TextBox ID="TextBox3" runat="server" class="form-control" placeholder="Enter your last name"></asp:TextBox>
-                                             
-                                                <label for="inputEmail">Email address</label>
-                                            </div>
-                                            <div class="row mb-3">
-                                                <div class="col-md-6">
-                                                    <div class="form-floating mb-3 mb-md-0">
-                                                        <asp:TextBox ID="TextBox4" runat="server" class="form-control" placeholder="Create a password" ></asp:TextBox>
-                                                        
-                                                        <label for="inputPassword">Password</label>
-                                                    </div>
-                                                </div>
-                                                <div class="col-md-6">
-                                                    <div class="form-floating mb-3 mb-md-0">
-                                                        <asp:TextBox ID="TextBox5" runat="server" class="form-control" placeholder="Confirm password"></asp:TextBox>
-                                                         <label for="inputPasswordConfirm">Confirm Password</label>
-                                                    </div>
-                                                </div>
+  <div class="row g-3">
+
+    <!-- Register No -->
+    <div class="col-md-6">
+      <div class="form-floating">
+        <asp:TextBox ID="TextBox1" runat="server" ClientIDMode="Static"
+          CssClass="form-control" placeholder=" " />
+        <label for="TextBox1">Register No</label>
+      </div>
+    </div>
+
+    <!-- Name -->
+    <div class="col-md-6">
+      <div class="form-floating">
+        <asp:TextBox ID="TextBox2" runat="server" ClientIDMode="Static"
+          CssClass="form-control" placeholder=" " />
+        <label for="TextBox2">Name</label>
+      </div>
+    </div>
+
+    <!-- Age -->
+    <div class="col-md-6">
+      <div class="form-floating">
+        <asp:TextBox ID="TextBox3" runat="server" ClientIDMode="Static"
+          CssClass="form-control" placeholder=" " TextMode="Number" />
+        <label for="TextBox3">Age</label>
+      </div>
+    </div>
+
+   <div class="col-md-6">
+      <div class="form-floating">
+        <asp:TextBox ID="TextBox4" runat="server" ClientIDMode="Static"
+          CssClass="form-control" placeholder=" " TextMode="Phone" />
+        <label for="TextBox4">Mobile</label>
+      </div>
+    </div>
+
+    <!-- Class -->
+    <div class="col-md-6">
+      <div class="form-floating">
+        <asp:TextBox ID="TextBox5" runat="server" ClientIDMode="Static"
+          CssClass="form-control" placeholder=" " />
+        <label for="TextBox5">Class</label>
+      </div>
+    </div>
+
+    <!-- Photo (File Upload) -->
+   <div class="col-md-6"> <div class="form-floating">
+       <asp:FileUpload ID="FileUpload1" runat="server" ClientIDMode="Static" CssClass="form-control" />
+       <asp:Label ID="Label3" runat="server" ></asp:Label>
+        </div> 
+      </div>
+      
+
+    <!-- Email -->
+    <div class="col-md-6">
+      <div class="form-floating">
+        <asp:TextBox ID="TextBox7" runat="server" ClientIDMode="Static"
+          CssClass="form-control" placeholder=" " TextMode="Email" />
+        <label for="TextBox7">Email</label>
+      </div>
+    </div>
+
+    <!-- Password -->
+    <div class="col-md-6">
+      <div class="form-floating">
+        <asp:TextBox ID="TextBox8" runat="server" ClientIDMode="Static"
+          CssClass="form-control" placeholder=" " TextMode="Password" />
+        <label for="TextBox8">Password</label>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Submit Button -->
+  <div class="mt-3 text-end">
+    <asp:Button ID="btnSubmit" runat="server" Text="Submit"
+      CssClass="btn btn-primary" OnClick="btnSubmit_Click" />
+  </div>
+</form>
 
 
-                                                
 
 
 
 
-                                            </div>
+
+                                            <%--</div>
                                             <div class="mt-4 mb-0">
                                                 <div class="d-grid">
                                                     <asp:Button ID="Button2" runat="server" Text="SUBMIT" class="btn btn-primary btn-block" OnClick="Button2_Click" />
                                                     </div>
                                             </div>
-                                        </form>
+                                        </form>--%>
                                     </div>
                                     <div class="card-footer text-center py-3">
                                         <div >

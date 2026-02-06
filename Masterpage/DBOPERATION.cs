@@ -14,7 +14,7 @@ namespace Masterpage
 
         public DBOPERATION()
         {
-            con = new SqlConnection("Data Source=(localdb)\\MSSQLLocalDB;Initial Catalog=STUDENTADNDSTAFF_DB;Integrated Security=True;TrustServerCertificate=True");
+            con = new SqlConnection("Data Source=(localdb)\\MSSQLLocalDB;Initial Catalog=Exam_DB;Integrated Security=True;TrustServerCertificate=True");
 
 
             cmd = new SqlCommand();

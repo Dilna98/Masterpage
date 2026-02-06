@@ -67,33 +67,35 @@
     </Reference>
   </ItemGroup>
   <ItemGroup>
-    <Content Include="AdminView.aspx" />
     <Content Include="assets\demo\chart-area-demo.js" />
     <Content Include="assets\demo\chart-bar-demo.js" />
     <Content Include="assets\demo\chart-pie-demo.js" />
     <Content Include="assets\demo\datatables-demo.js" />
     <Content Include="assets\img\error-404-monochrome.svg" />
     <Content Include="css\styles.css" />
+    <Content Include="Index.aspx" />
     <Content Include="js\datatables-simple-demo.js" />
     <Content Include="js\scripts.js" />
     <Content Include="Login_page.aspx" />
     <Content Include="Registration_page.aspx" />
-    <Content Include="Staffregistration.aspx" />
     <Content Include="Web.config" />
     <Content Include="Admin_home.aspx" />
-    <Content Include="Admin_View.aspx" />
-    <Content Include="Staff_home.aspx" />
-    <Content Include="Staff_complaint.aspx" />
+    <Content Include="Admin_view.aspx" />
+    <Content Include="student_home.aspx" />
+    <Content Include="WebForm4.aspx" />
+    <Content Include="Add_Mark.aspx" />
+    <Content Include="Add_studymaterial.aspx" />
+    <Content Include="Result.aspx" />
   </ItemGroup>
   <ItemGroup>
-    <Compile Include="AdminView.aspx.cs">
-      <DependentUpon>AdminView.aspx</DependentUpon>
+    <Compile Include="DBOPERATION.cs" />
+    <Compile Include="Index.aspx.cs">
+      <DependentUpon>Index.aspx</DependentUpon>
       <SubType>ASPXCodeBehind</SubType>
     </Compile>
-    <Compile Include="AdminView.aspx.designer.cs">
-      <DependentUpon>AdminView.aspx</DependentUpon>
+    <Compile Include="Index.aspx.designer.cs">
+      <DependentUpon>Index.aspx</DependentUpon>
     </Compile>
-    <Compile Include="DBOPERATION.cs" />
     <Compile Include="LOGIN.cs" />
     <Compile Include="Login_page.aspx.cs">
       <DependentUpon>Login_page.aspx</DependentUpon>
@@ -124,52 +126,69 @@
     <Compile Include="Registration_page.aspx.designer.cs">
       <DependentUpon>Registration_page.aspx</DependentUpon>
     </Compile>
-    <Compile Include="Admin_View.aspx.cs">
-      <DependentUpon>Admin_View.aspx</DependentUpon>
+    <Compile Include="Admin_view.aspx.cs">
+      <DependentUpon>Admin_view.aspx</DependentUpon>
       <SubType>ASPXCodeBehind</SubType>
     </Compile>
-    <Compile Include="Admin_View.aspx.designer.cs">
-      <DependentUpon>Admin_View.aspx</DependentUpon>
+    <Compile Include="Admin_view.aspx.designer.cs">
+      <DependentUpon>Admin_view.aspx</DependentUpon>
     </Compile>
-    <Compile Include="Staff.Master.cs">
-      <DependentUpon>Staff.Master</DependentUpon>
+    <Compile Include="Students.Master.cs">
+      <DependentUpon>Students.Master</DependentUpon>
       <SubType>ASPXCodeBehind</SubType>
     </Compile>
-    <Compile Include="Staff.Master.designer.cs">
-      <DependentUpon>Staff.Master</DependentUpon>
+    <Compile Include="Students.Master.designer.cs">
+      <DependentUpon>Students.Master</DependentUpon>
     </Compile>
-    <Compile Include="Staffregistration.aspx.cs">
-      <DependentUpon>Staffregistration.aspx</DependentUpon>
+    <Compile Include="student_home.aspx.cs">
+      <DependentUpon>student_home.aspx</DependentUpon>
       <SubType>ASPXCodeBehind</SubType>
     </Compile>
-    <Compile Include="Staffregistration.aspx.designer.cs">
-      <DependentUpon>Staffregistration.aspx</DependentUpon>
+    <Compile Include="student_home.aspx.designer.cs">
+      <DependentUpon>student_home.aspx</DependentUpon>
     </Compile>
-    <Compile Include="Staff_home.aspx.cs">
-      <DependentUpon>Staff_home.aspx</DependentUpon>
+    <Compile Include="WebForm4.aspx.cs">
+      <DependentUpon>WebForm4.aspx</DependentUpon>
       <SubType>ASPXCodeBehind</SubType>
     </Compile>
-    <Compile Include="Staff_home.aspx.designer.cs">
-      <DependentUpon>Staff_home.aspx</DependentUpon>
+    <Compile Include="WebForm4.aspx.designer.cs">
+      <DependentUpon>WebForm4.aspx</DependentUpon>
     </Compile>
-    <Compile Include="Staff_complaint.aspx.cs">
-      <DependentUpon>Staff_complaint.aspx</DependentUpon>
+    <Compile Include="Add_Mark.aspx.cs">
+      <DependentUpon>Add_Mark.aspx</DependentUpon>
       <SubType>ASPXCodeBehind</SubType>
     </Compile>
-    <Compile Include="Staff_complaint.aspx.designer.cs">
-      <DependentUpon>Staff_complaint.aspx</DependentUpon>
+    <Compile Include="Add_Mark.aspx.designer.cs">
+      <DependentUpon>Add_Mark.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Add_studymaterial.aspx.cs">
+      <DependentUpon>Add_studymaterial.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Add_studymaterial.aspx.designer.cs">
+      <DependentUpon>Add_studymaterial.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Result.aspx.cs">
+      <DependentUpon>Result.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Result.aspx.designer.cs">
+      <DependentUpon>Result.aspx</DependentUpon>
     </Compile>
   </ItemGroup>
   <ItemGroup>
     <None Include="packages.config" />
     <Content Include="ADMIN.Master" />
-    <Content Include="Staff.Master" />
+    <Content Include="Students.Master" />
     <None Include="Web.Debug.config">
       <DependentUpon>Web.config</DependentUpon>
     </None>
     <None Include="Web.Release.config">
       <DependentUpon>Web.config</DependentUpon>
     </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="upimage\" />
   </ItemGroup>
   <PropertyGroup>
     <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">10.0</VisualStudioVersion>

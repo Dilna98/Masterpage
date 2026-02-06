@@ -1,12 +1,8 @@
 ﻿using System;
-using System.Collections;
 using System.Collections.Generic;
 using System.Data;
-using System.Data.SqlClient;
-using System.Drawing;
 using System.Linq;
 using System.Web;
-using System.Web.Services.Description;
 using System.Web.UI;
 using System.Web.UI.WebControls;
 
@@ -14,35 +10,20 @@ namespace Masterpage
 {
     public partial class WebForm2 : System.Web.UI.Page
     {
+        DBOPERATION db = new DBOPERATION();
         protected void Page_Load(object sender, EventArgs e)
         {
             if (!IsPostBack)
             {
-                grid();
+                BindGrid();
             }
-
         }
-            public void grid()
+        private void BindGrid()
         {
-            DBOPERATION dbo = new DBOPERATION();
-            string query1 = "select * from REGISTRATIONTABLE";
-            DataTable dt = dbo.exetable(query1);
+            string sql = "SELECT * FROM registration_tb"; // use your actual table name
+            DataTable dt = db.exetable(sql);
             GridView1.DataSource = dt;
             GridView1.DataBind();
-
-
-        }
-        
-        protected void LinkButton1_Click(object sender, EventArgs e)
-        {
-            int rid = Convert.ToInt32((sender as LinkButton).CommandArgument);
-            string query = "update REGISTRATIONTABLE set STATUS ='APPROVED' WHERE RID= "+ rid;
-            
-            DBOPERATION db = new DBOPERATION();
-            db.exenonquery(query);
-
-            grid();
-
         }
     }
 }

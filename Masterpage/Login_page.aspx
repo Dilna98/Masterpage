@@ -30,10 +30,11 @@
                                                 <label for="inputEmail">Email address</label>
                                             </div>
                                             <div class="form-floating mb-3">
-                                                <asp:TextBox ID="TextBox2" runat="server" class="form-control" placeholder="Password" ></asp:TextBox>
+                                                <asp:TextBox ID="TextBox2" runat="server" class="form-control" placeholder="Password" OnTextChanged="TextBox2_TextChanged" ></asp:TextBox>
                                                 
                                                 <label for="inputPassword">Password</label>
                                             </div>
+                                            
                                             <div class="form-check mb-3">
                                                 <asp:TextBox ID="TextBox3" runat="server" class="form-check-input" ></asp:TextBox>
                                                 

@@ -7,7 +7,7 @@ using System.Web.UI.WebControls;
 
 namespace Masterpage
 {
-    public partial class Staff : System.Web.UI.MasterPage
+    public partial class Students : System.Web.UI.MasterPage
     {
         protected void Page_Load(object sender, EventArgs e)
         {

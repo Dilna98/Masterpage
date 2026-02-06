@@ -2,6 +2,7 @@
 using System.Collections.Generic;
 using System.Data.SqlClient;
 using System.Linq;
+using System.Reflection.Emit;
 using System.Web;
 using System.Web.UI;
 using System.Web.UI.WebControls;
@@ -17,13 +18,21 @@ namespace Masterpage
 
         protected void Button2_Click(object sender, EventArgs e)
         {
-            string query = "insert into registrationtable (FNAME,LNAME,EMAIL,PASSWORD,CPASSWORD,TYPE,STATUS) VALUES('" + TextBox1.Text + "','"+TextBox2.Text+"','" + TextBox3.Text +"','" +TextBox4.Text +"','"+TextBox5.Text+"','ADMIN','PENDING')";
-            string query1 = "insert into logintable  values( (select max(RID) from registrationtable),'ADMIN','" + TextBox3.Text + "' , '"+TextBox4.Text+"')";
+           
+
+        }
+
+        protected void btnSubmit_Click(object sender, EventArgs e)
+        {
+            if (FileUpload1.HasFile)
+            {
+                FileUpload1.SaveAs(Server.MapPath("~/upimage/" + FileUpload1.FileName));
+                Label3.Text = FileUpload1.FileName;
+            }
+            string query = "insert into Registration_TB (RegisterNo,Name,Age,Mobile,Class,Photo,Email,Password) VALUES( '" + TextBox1.Text + "', '" + TextBox2.Text + "','" + TextBox3.Text + "','" + TextBox4.Text + "','" + TextBox5.Text + "','" + Label3.Text + "' ,'" + TextBox7.Text + "','" + TextBox8.Text + "')";
             DBOPERATION db = new DBOPERATION();
             db.exenonquery(query);
-            db.exenonquery(query1);
             Response.Redirect("Login_page.aspx");
-
         }
     }
 }
