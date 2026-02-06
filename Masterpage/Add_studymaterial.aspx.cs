@@ -25,7 +25,7 @@ namespace Masterpage
             {
                 FileUpload1.SaveAs(Server.MapPath("~/upimage/" + FileUpload1.FileName));
                 Label3.Text = FileUpload1.FileName;
-                SqlCommand cmd = new SqlCommand("INSERT INTO StudyMaterial_TB (Filename) VALUES (@Filename)", con);
+                SqlCommand cmd = new SqlCommand("INSERT INTO StudyMaterial_TB (Filename) VALUES ( '"+FileUpload1.FileName+"')", con);
                 con.Open();
                 cmd.ExecuteNonQuery();
                 con.Close();

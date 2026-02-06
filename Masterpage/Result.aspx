@@ -12,12 +12,7 @@
             <asp:BoundField DataField="English" HeaderText="English" />
             <asp:BoundField DataField="Java" HeaderText="Java" />
             <asp:BoundField DataField="CPlusPlus" HeaderText="C++" />
-            <asp:TemplateField HeaderText="Total">
-                <ItemTemplate>
-                    <%# Convert.ToInt32(Eval("Maths")) + Convert.ToInt32(Eval("English")) 
-                        + Convert.ToInt32(Eval("Java")) + Convert.ToInt32(Eval("CPlusPlus")) %>
-                </ItemTemplate>
-            </asp:TemplateField>
+            <asp:BoundField DataField="Total" HeaderText="Total" />
         </Columns>
     </asp:GridView>
 </asp:Content>

@@ -38,7 +38,7 @@ namespace Masterpage
 
         protected void btnSubmit_Click(object sender, EventArgs e)
         {
-            string query = "insert into marks_tb (maths,english,java,cplusplus) VALUES('" +TextBox1.Text + "','" + TextBox2.Text + "','" + TextBox3.Text + "','" + TextBox5.Text + "')";
+            string query = "insert into marks_tb (id,maths,english,java,cplusplus) VALUES("+ddlStudent.SelectedValue +",'" + TextBox1.Text + "','" + TextBox2.Text + "','" + TextBox3.Text + "','" + TextBox5.Text + "')";
             DBOPERATION db = new DBOPERATION();
             db.exenonquery(query);
             

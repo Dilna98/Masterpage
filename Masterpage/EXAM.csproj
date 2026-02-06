@@ -82,10 +82,13 @@
     <Content Include="Admin_home.aspx" />
     <Content Include="Admin_view.aspx" />
     <Content Include="student_home.aspx" />
+    <Content Include="ViewStudyMaterial.aspx" />
     <Content Include="WebForm4.aspx" />
     <Content Include="Add_Mark.aspx" />
     <Content Include="Add_studymaterial.aspx" />
     <Content Include="Result.aspx" />
+    <Content Include="StudentProfile.aspx" />
+    <Content Include="ViewMark.aspx" />
   </ItemGroup>
   <ItemGroup>
     <Compile Include="DBOPERATION.cs" />
@@ -147,6 +150,13 @@
     <Compile Include="student_home.aspx.designer.cs">
       <DependentUpon>student_home.aspx</DependentUpon>
     </Compile>
+    <Compile Include="ViewStudyMaterial.aspx.cs">
+      <DependentUpon>ViewStudyMaterial.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ViewStudyMaterial.aspx.designer.cs">
+      <DependentUpon>ViewStudyMaterial.aspx</DependentUpon>
+    </Compile>
     <Compile Include="WebForm4.aspx.cs">
       <DependentUpon>WebForm4.aspx</DependentUpon>
       <SubType>ASPXCodeBehind</SubType>
@@ -174,6 +184,20 @@
     </Compile>
     <Compile Include="Result.aspx.designer.cs">
       <DependentUpon>Result.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="StudentProfile.aspx.cs">
+      <DependentUpon>StudentProfile.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="StudentProfile.aspx.designer.cs">
+      <DependentUpon>StudentProfile.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ViewMark.aspx.cs">
+      <DependentUpon>ViewMark.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ViewMark.aspx.designer.cs">
+      <DependentUpon>ViewMark.aspx</DependentUpon>
     </Compile>
   </ItemGroup>
   <ItemGroup>

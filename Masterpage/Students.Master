@@ -50,17 +50,17 @@
                             <div class="sb-sidenav-menu-heading">Profile</div>
                             <a class="nav-link" href="StudentProfile.aspx">
                                 <div class="sb-nav-link-icon"><i class="fas fa-user"></i></div>
-                                View/Edit Profile
+                                 Profile
                             </a>
 
                             <div class="sb-sidenav-menu-heading">Marks</div>
-                            <a class="nav-link" href="StudentMarks.aspx">
+                            <a class="nav-link" href="ViewMark.aspx">
                                 <div class="sb-nav-link-icon"><i class="fas fa-book"></i></div>
                                 View Marks
                             </a>
 
                             <div class="sb-sidenav-menu-heading">Study Material</div>
-                            <a class="nav-link" href="StudentStudyMaterial.aspx">
+                            <a class="nav-link" href="ViewStudyMaterial.aspx">
                                 <div class="sb-nav-link-icon"><i class="fas fa-folder-open"></i></div>
                                 View Study Material
                             </a>

@@ -23,7 +23,7 @@ namespace Masterpage
             private void LoadResults()
         {
             
-            string query = "select * from marks_tb";
+            string query = "select RegisterNo RegNo,Name,Maths,English,Java,CPlusPlus,Maths+English+Java+CPlusPlus as Total from marks_tb M join Registration_TB S on s.ID=M.ID\r\n";
             SqlDataAdapter da = new SqlDataAdapter(query, con);
             DataTable dt = new DataTable();
             da.Fill(dt);
